@@ -1,0 +1,13 @@
+@media (max-width: 768px) {
+            .button {
+                background-color: #2ac132; /*  на мобильных */
+                padding: 20px;
+                font-size: 18px;
+            }
+            /* Убираем hover эффект на мобильных */
+        /* .button:hover {
+        transform: none;
+        box-shadow: none;
+    }
+        } */
+        }
